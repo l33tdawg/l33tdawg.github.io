@@ -223,6 +223,7 @@ h2{font-size:clamp(38px,4vw,58px);font-weight:700;letter-spacing:-.045em;word-sp
 .book-secondary-links{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:14px}
 .book-synopsis-copy p em{font-style:italic}
 .book-editions-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.book-editions-grid .other-project p{max-width:520px}
 .edition-card{cursor:default}
 .edition-card:hover{background:#fff}
 .edition-price{font-size:11px;border:1px solid #111;padding:3px 8px;letter-spacing:.04em}
